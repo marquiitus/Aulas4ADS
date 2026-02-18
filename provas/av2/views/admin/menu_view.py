@@ -36,10 +36,6 @@ class MenuAdminView:
         funcionalidades = [
             ("👨‍⚕️ Gerenciar Médicos", self.gerenciar_medicos, "#FF9800"),
             ("👥 Gerenciar Pacientes", self.gerenciar_pacientes, "#2196F3"),
-            ("📅 Agenda Geral", self.ver_agenda_geral, "#4CAF50"),
-            ("📊 Relatórios do Sistema", self.gerar_relatorios, "#9C27B0"),
-            ("⚙️ Configurações", self.configurar_sistema, "#607D8B"),
-            ("🔐 Controle de Acessos", self.controle_acessos, "#795548"),
         ]
         
         for i, (texto, comando, cor) in enumerate(funcionalidades):
@@ -62,18 +58,6 @@ class MenuAdminView:
     
     def gerenciar_pacientes(self):
         self.controller.abrir_gerenciamento_pacientes()
-    
-    def ver_agenda_geral(self):
-        self.controller.abrir_agenda_geral()
-    
-    def gerar_relatorios(self):
-        self.controller.abrir_relatorios_admin()
-    
-    def configurar_sistema(self):
-        self.controller.abrir_configuracoes()
-    
-    def controle_acessos(self):
-        self.controller.abrir_controle_acessos()
     
     def sair(self):
         self.controller.voltar_principal()
